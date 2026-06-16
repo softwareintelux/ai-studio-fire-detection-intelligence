@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Fire Detection \u0026 Risk Intelligence",
+  "description": "AI-powered fire and smoke detection, threat analysis, environmental fire risk calculator, and interactive safety responder with live simulated telemetry.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
